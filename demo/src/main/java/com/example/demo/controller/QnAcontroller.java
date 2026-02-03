@@ -28,7 +28,7 @@ public class QnAcontroller {
 
         @GetMapping("/ask")
         public String ask(@RequestParam String question) {
-            return chatService.chatWithPdf(question, vectorStore);
+            return chatService.chatWithPdf(question);
         }
 
 }
